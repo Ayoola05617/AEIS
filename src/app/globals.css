@@ -1,26 +1,178 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #F7F5EE;
+  --foreground: #10251F;
+  --primary: #10251F;
+  --secondary: #10251F;
+  --accent: #D1A45D;
+  --muted: #667066;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+* {
+  box-sizing: border-box;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 76px;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-inter), sans-serif;
+  margin: 0;
+}
+
+button, a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Compact, consistent section rhythm across the full page */
+section[id] {
+  scroll-margin-top: 76px;
+  border-top: 1px solid rgba(23, 37, 31, 0.06);
+}
+
+#about,
+#programmes,
+#future-tech,
+#educators,
+#uop,
+#disn,
+#impact,
+#partners,
+#register {
+  padding-top: clamp(4rem, 7vw, 5.75rem);
+  padding-bottom: clamp(4rem, 7vw, 5.75rem);
+  background-image: none;
+}
+
+#about h2,
+#programmes h2,
+#future-tech h2,
+#educators h2,
+#uop h2,
+#disn h2,
+#impact h2,
+#partners h2 {
+  line-height: 1.08;
+}
+
+#about p,
+#programmes p,
+#educators p,
+#uop p,
+#disn p,
+#impact p,
+#partners p,
+#register p {
+  text-wrap: pretty;
+}
+
+@media (max-width: 767px) {
+  #about,
+  #programmes,
+  #future-tech,
+  #educators,
+  #uop,
+  #disn,
+  #impact,
+  #partners,
+  #register {
+    padding-top: 3.5rem;
+    padding-bottom: 3.5rem;
+  }
+
+  #about h2,
+  #programmes h2,
+  #future-tech h2,
+  #educators h2,
+  #uop h2,
+  #disn h2,
+  #impact h2,
+  #partners h2,
+  #register h2 {
+    font-size: clamp(2.25rem, 10vw, 3rem);
+  }
+}
+
+@media (min-width: 1024px) {
+  #about,
+  #programmes,
+  #future-tech,
+  #educators,
+  #uop,
+  #disn,
+  #impact,
+  #partners,
+  #register {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+  }
+}
+
+/* Improve tap targets and long-page navigation affordances */
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+nav a,
+nav button {
+  min-height: 44px;
+}
+
+::selection {
+  background: #008c83;
+  color: white;
+}
+
+#about [class*="rounded-3xl"],
+#programmes [class*="rounded-3xl"],
+#future-tech [class*="rounded-3xl"],
+#educators [class*="rounded-3xl"],
+#uop [class*="rounded-3xl"],
+#disn [class*="rounded-3xl"],
+#impact [class*="rounded-"],
+#partners [class*="rounded-"],
+#register [class*="rounded-"] {
+  border-radius: 12px;
+}
+
+#about [class*="rounded-full"],
+#programmes [class*="rounded-full"],
+#future-tech [class*="rounded-full"],
+#educators [class*="rounded-full"],
+#uop [class*="rounded-full"],
+#disn [class*="rounded-full"],
+#impact [class*="rounded-full"],
+#partners [class*="rounded-full"],
+#register [class*="rounded-full"] {
+  border-radius: 6px;
+}
+
+#about [class*="shadow-xl"],
+#programmes [class*="shadow-xl"],
+#educators [class*="shadow-xl"],
+#uop [class*="shadow-xl"],
+#disn [class*="shadow-xl"],
+#impact [class*="shadow-xl"],
+#partners [class*="shadow-xl"],
+#register [class*="shadow-xl"] {
+  box-shadow: 0 12px 32px rgba(23, 37, 31, 0.055);
+}
+
+/* Keep section numbers and labels typographically restrained */
+#about span[class*="tracking"],
+#programmes span[class*="tracking"],
+#future-tech span[class*="tracking"],
+#educators span[class*="tracking"],
+#uop span[class*="tracking"],
+#disn span[class*="tracking"],
+#impact span[class*="tracking"],
+#partners span[class*="tracking"],
+#register span[class*="tracking"] {
+  letter-spacing: 0.16em;
 }
