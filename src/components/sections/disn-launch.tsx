@@ -95,7 +95,7 @@ export default function DisnLaunch() {
 
             <div className="mt-9 flex flex-wrap gap-4">
               <Link
-                href="#register"
+                href="/register"
                 className="inline-flex items-center gap-3 rounded-full bg-[#10253D] px-7 py-4 font-bold text-white transition hover:bg-[#D1A45D] hover:text-[#10251F]"
               >
                 Register Your School

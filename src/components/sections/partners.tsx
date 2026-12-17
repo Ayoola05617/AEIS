@@ -70,7 +70,7 @@ export default function Partners() {
             </p>
 
             <Link
-              href="#register"
+              href="/register?type=partner"
               className="group mt-9 inline-flex items-center gap-3 rounded-md bg-[#10251F] px-7 py-4 text-sm font-bold text-white transition hover:bg-[#D1A45D] hover:text-[#10251F]"
             >
               Become a Partner
@@ -133,7 +133,7 @@ export default function Partners() {
             </div>
 
             <Link
-              href="#register"
+              href="/register?type=partner"
               className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-4 text-sm font-bold text-[#10251F] transition hover:bg-[#D1A45D]"
             >
               Explore Partnership

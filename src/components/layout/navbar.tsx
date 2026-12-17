@@ -6,10 +6,10 @@ import { Menu, X, ArrowUpRight } from "lucide-react";
 import Image from "next/image";
 
 const navLinks = [
-  { label: "About", href: "#about" },
-  { label: "Programmes", href: "#programmes" },
-  { label: "Our Impact", href: "#impact" },
-  { label: "Partners", href: "#partners" },
+  { label: "About", href: "/#about" },
+  { label: "Programmes", href: "/#programmes" },
+  { label: "Our Impact", href: "/#impact" },
+  { label: "Partners", href: "/#partners" },
 ];
 
 export default function Navbar() {
@@ -56,7 +56,7 @@ export default function Navbar() {
 
         {/* Desktop CTA */}
         <Link
-          href="#register"
+          href="/register"
           className="hidden items-center gap-2 rounded-md bg-[#D1A45D] px-5 py-3 text-sm font-bold text-[#10251F] transition hover:bg-white lg:flex"
         >
           Register Now
@@ -90,7 +90,7 @@ export default function Navbar() {
             ))}
 
             <Link
-              href="#future-tech"
+              href="/#future-tech"
               onClick={() => setIsOpen(false)}
               className="text-sm font-medium text-white/80 hover:text-[#D1A45D]"
             >
@@ -98,7 +98,7 @@ export default function Navbar() {
             </Link>
 
             <Link
-              href="#register"
+              href="/register"
               onClick={() => setIsOpen(false)}
               className="flex items-center justify-center gap-2 rounded-md bg-[#D1A45D] px-5 py-3 font-bold text-[#10251F]"
             >

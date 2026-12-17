@@ -9,12 +9,12 @@ import {
 import Image from "next/image";
 
 const footerLinks = [
-  { label: "About", href: "#about" },
-  { label: "Programmes", href: "#programmes" },
-  { label: "Future Tech Challenge", href: "#future-tech" },
-  { label: "Educators Workshop", href: "#educators" },
-  { label: "Our Impact", href: "#impact" },
-  { label: "Partnerships", href: "#partners" },
+  { label: "About", href: "/#about" },
+  { label: "Programmes", href: "/#programmes" },
+  { label: "Future Tech Challenge", href: "/#future-tech" },
+  { label: "Educators Workshop", href: "/#educators" },
+  { label: "Our Impact", href: "/#impact" },
+  { label: "Partnerships", href: "/#partners" },
 ];
 
 export default function Footer() {
@@ -70,7 +70,7 @@ export default function Footer() {
                 </Link>
               ))}
               <Link
-                href="#register"
+                href="/register"
                 className="flex w-fit items-center gap-2 text-sm font-bold text-[#D1A45D] hover:text-white"
               >
                 Register Now
@@ -88,9 +88,11 @@ export default function Footer() {
               <div className="flex items-start gap-3">
                 <MapPin size={18} className="mt-1 shrink-0 text-[#D1A45D]" />
                 <p className="text-sm leading-7 text-white/55">
+                  Ilorin Innovation Lab,
+                  <br />
                   Kwara State Library Complex,
                   <br />
-                  Ilorin, Kwara State, Nigeria
+                  Post Office, Ilorin
                 </p>
               </div>
 

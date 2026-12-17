@@ -97,7 +97,7 @@ export default function EducatorsWorkshop() {
             </div>
 
             <Link
-              href="#register"
+              href="/register"
               className="mt-10 inline-flex items-center gap-3 rounded-md bg-[#10251F] px-8 py-4 font-bold text-white transition hover:bg-[#D1A45D] hover:text-[#10251F]"
             >
               Register for the Workshop

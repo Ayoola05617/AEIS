@@ -70,7 +70,7 @@ export default function Hero() {
 
               <div>
                 <p className="text-xs text-white/50">Event Date</p>
-                <p className="text-sm font-bold">25 January 2027</p>
+                <p className="text-sm font-bold">Saturday, 20 March 2027</p>
               </div>
             </div>
 
@@ -81,7 +81,7 @@ export default function Hero() {
 
               <div>
                 <p className="text-xs text-white/50">Event Location</p>
-                <p className="text-sm font-bold">Ilorin, Nigeria</p>
+                <p className="text-sm font-bold">Ilorin Innovation Hub, Ilorin</p>
               </div>
             </div>
 
@@ -91,10 +91,10 @@ export default function Hero() {
           <div className="mt-8 flex flex-col gap-4 sm:flex-row">
 
             <Link
-              href="#register"
+              href="/register"
               className="group flex items-center justify-center gap-3 rounded-md bg-[#D1A45D] px-7 py-3.5 font-bold text-[#10251F] transition duration-300 hover:bg-white"
             >
-              Register for the Summit
+              Register Now
 
               <ArrowRight
                 size={19}
